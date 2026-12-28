@@ -184,12 +184,13 @@ weight = 1
 <!-- keep to only recent 5 news articles, implement a past news link -->
 <p>
 <ul class="one">
+<li><em>Dec 26</em>: Stoked to receive a grant from WARF and TOTO 
 <li><em>Oct 26</em>: Xincheng will present a <a href="/files/leakage-demo-mobicom26.pdf">magnetometer-based sensor</a> that boosts the efficiency of electrical fault debugging at MobiCom Demos 2026 in Austin 
 <li><em>Aug 26</em>: <a href="https://research.wisc.edu/2026-recipients-igniting-interdisciplinary-innovation-i%c2%b3-initiative/">Juno</a> is one of the recipients of the I<sup>3</sup> initative
 <li><em>May 26</em>: <a href="/research#umbra">Umbra</a> accepted at IEEE Sensors Journal
 <li><em>Mar 26</em>: <a href="/research#polypulse">PolyPulse</a> accepted at Nature Communications 
 <!-- <li><em>Feb 26</em>: Paper on handling glare in solid-state lidars at CVPR 26  -->
-<li><em>Feb 25</em>: <a href="/research#sharp">Sharp</a> presented at HotMobile 26 
+<!-- <li><em>Feb 25</em>: <a href="/research#sharp">Sharp</a> presented at HotMobile 26  -->
 <!-- <li><em>Nov 25</em>: <a href="/research#radarsim">RadarSim</a> accepted at 3DV 26  -->
 <!-- <li><em>June 25</em>: <a href="/research#grt">GRT</a> accepted at ICCV 25  -->
 <!-- <li><em>May 25</em>: <a href="/research#metamorph">Metamorph</a> presented at ICRA 25 -->
@@ -217,6 +218,7 @@ weight = 1
 <ul class="one">
 <li>Intro to Computer Networks (640): F25 
 <li>Big Ideas In Wireless: Perception and Communication (839): S25, S26
+<li>Wireless Sensing Systems (839): S27
 </ul>
 </p>
 
@@ -226,7 +228,7 @@ weight = 1
 <p>
 <h4>Technical Program Committee</h4>
 <ul class="one">
-<li>MobiCom: 2025-26 
+<li>MobiCom: 2025-27 
 <li>MobiSys: 2025
 <li>SenSys: 2026
 </ul>

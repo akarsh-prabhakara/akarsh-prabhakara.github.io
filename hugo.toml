@@ -10,7 +10,7 @@ theme = 'hugo-bearblog'
 title = "Akarsh Prabhakara"
 author = "Akarsh Prabhakara"
 copyright = "Copyright © 2025, Akarsh Prabhakara"
-languageCode = "en-US"
+locale = "en-US"
 
 
 # Generate a nice robots.txt for SEO
